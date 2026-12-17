@@ -107,6 +107,6 @@ mission.init = function(self, scriptMgr, sim, ...)
 		script:waitFrames(0.5 * cdefs.SECONDS)
 		doLaserRecapturePresentation(script, sim, agent)
 		angryGuards(script, sim, agent)
-		sim:trackerAdvance(1, STRINGS.MOREMISSIONS.MISSIONS.VANILLA_HARDMODE.SECURITY.PRESSURE_PLATE)
+		sim:trackerAdvance(1, STRINGS.MOREMISSIONS.MISSIONS.VANILLA_HARDMODE.SECURITY_PRESSURE_PLATE)
 	end)
 end
